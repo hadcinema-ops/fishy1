@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/next"
+    }
+  ],
+  "env": {
+    "HELIUS_KEY": "@helius_key",
+    "BIRDEYE_KEY": "@birdeye_key"
+  }
+}
